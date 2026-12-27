@@ -1,0 +1,34 @@
+{
+  "board": [
+    {
+      "name": "Nathaniel Stensen",
+      "title": "Leder",
+      "img": "/images/people-2025-26/portrait-02.jpeg",
+      "link": "https://www.linkedin.com/in/nathaniel-stensen-5658aa257/"
+    },
+    {
+      "name": "Jens Karlsen",
+      "title": "Leder portefølje",
+      "img": "/images/people-2026-27/jens.jpg",
+      "link": "https://www.linkedin.com/in/jens-karlsen-6b63a3383/"
+    },
+    {
+      "name": "Trym Oscar Lillevik Bårdsen",
+      "title": "Leder analyse",
+      "img": "/images/people-2025-26/portrait-04.jpeg",
+      "link": "https://www.linkedin.com/in/trym-bårdsen-365595294/"
+    },
+    {
+      "name": "Kristine Lunde",
+      "title": "Leder web",
+      "img": "/images/people-2026-27/kristine.jpg",
+      "link": "https://www.linkedin.com/in/kristine-lunde-3b2316386/"
+    },
+    {
+      "name": "Iris Næss",
+      "title": "SoMe-ansvarlig",
+      "img": "/images/people-2026-27/iris.jpg",
+      "link": "https://www.linkedin.com/in/iris-n%C3%A6ss-a05a98327/"
+    }
+  ]
+}

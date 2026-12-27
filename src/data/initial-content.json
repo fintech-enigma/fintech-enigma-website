@@ -1,0 +1,635 @@
+{
+  "returns": [
+    {
+      "date": "2023-02-26",
+      "monthly": 0,
+      "fund": 0,
+      "index_date": "2023-02-24",
+      "index_close": 1226.650024,
+      "benchmark": 0,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-03-26",
+      "monthly": 0,
+      "fund": 0,
+      "index_date": "2023-03-24",
+      "index_close": 1141.949951,
+      "benchmark": -6.904991,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-04-30",
+      "monthly": 0.81,
+      "fund": 0.81,
+      "index_date": "2023-04-28",
+      "index_close": 1226.439941,
+      "benchmark": -0.017127,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-05-28",
+      "monthly": 1.68,
+      "fund": 2.5,
+      "index_date": "2023-05-26",
+      "index_close": 1215.569946,
+      "benchmark": -0.903279,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-06-25",
+      "monthly": -0.97,
+      "fund": 1.51,
+      "index_date": "2023-06-23",
+      "index_close": 1193.98999,
+      "benchmark": -2.662539,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-07-30",
+      "monthly": 5.38,
+      "fund": 6.97,
+      "index_date": "2023-07-28",
+      "index_close": 1234.569946,
+      "benchmark": 0.645655,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-08-27",
+      "monthly": -3.42,
+      "fund": 3.31,
+      "index_date": "2023-08-25",
+      "index_close": 1231.939941,
+      "benchmark": 0.431249,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-09-24",
+      "monthly": 1.34,
+      "fund": 4.69,
+      "index_date": "2023-09-22",
+      "index_close": 1299.660034,
+      "benchmark": 5.951984,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-10-29",
+      "monthly": -4.03,
+      "fund": 0.47,
+      "index_date": "2023-10-27",
+      "index_close": 1263.810059,
+      "benchmark": 3.029392,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-11-26",
+      "monthly": 3.64,
+      "fund": 4.13,
+      "index_date": "2023-11-24",
+      "index_close": 1315.219971,
+      "benchmark": 7.220474,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2023-12-31",
+      "monthly": -1.16,
+      "fund": 2.92,
+      "index_date": "2023-12-29",
+      "index_close": 1306.609985,
+      "benchmark": 6.518564,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-01-28",
+      "monthly": 5.49,
+      "fund": 8.57,
+      "index_date": "2024-01-26",
+      "index_close": 1293.52002,
+      "benchmark": 5.451432,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-02-25",
+      "monthly": 2.26,
+      "fund": 11.03,
+      "index_date": "2024-02-23",
+      "index_close": 1260.800049,
+      "benchmark": 2.784007,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-03-31",
+      "monthly": 4.67,
+      "fund": 16.21,
+      "index_date": "2024-03-27",
+      "index_close": 1328.150024,
+      "benchmark": 8.274569,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-04-28",
+      "monthly": -0.53,
+      "fund": 15.6,
+      "index_date": "2024-04-26",
+      "index_close": 1365.930054,
+      "benchmark": 11.354504,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-05-26",
+      "monthly": 5.22,
+      "fund": 21.64,
+      "index_date": "2024-05-24",
+      "index_close": 1423.459961,
+      "benchmark": 16.044506,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-06-30",
+      "monthly": 1.89,
+      "fund": 23.94,
+      "index_date": "2024-06-28",
+      "index_close": 1422.349976,
+      "benchmark": 15.954017,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-07-28",
+      "monthly": 1.73,
+      "fund": 26.08,
+      "index_date": "2024-07-26",
+      "index_close": 1434.119995,
+      "benchmark": 16.913542,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-08-25",
+      "monthly": -0.05,
+      "fund": 26.02,
+      "index_date": "2024-08-23",
+      "index_close": 1434.47998,
+      "benchmark": 16.942889,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-09-29",
+      "monthly": -1.59,
+      "fund": 24.01,
+      "index_date": "2024-09-27",
+      "index_close": 1406.930054,
+      "benchmark": 14.696941,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-10-27",
+      "monthly": 2.99,
+      "fund": 27.72,
+      "index_date": "2024-10-25",
+      "index_close": 1461.209961,
+      "benchmark": 19.121993,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-11-24",
+      "monthly": 2.73,
+      "fund": 31.2,
+      "index_date": "2024-11-22",
+      "index_close": 1468.660034,
+      "benchmark": 19.729345,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2024-12-29",
+      "monthly": -0.21,
+      "fund": 30.92,
+      "index_date": "2024-12-27",
+      "index_close": 1425.099976,
+      "benchmark": 16.178205,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-01-26",
+      "monthly": 5,
+      "fund": 37.47,
+      "index_date": "2025-01-24",
+      "index_close": 1489.140015,
+      "benchmark": 21.398931,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-02-23",
+      "monthly": 0.89,
+      "fund": 38.7,
+      "index_date": "2025-02-21",
+      "index_close": 1500.23999,
+      "benchmark": 22.303832,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-03-30",
+      "monthly": -2.55,
+      "fund": 35.16,
+      "index_date": "2025-03-28",
+      "index_close": 1513.97998,
+      "benchmark": 23.423956,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-04-27",
+      "monthly": -1.64,
+      "fund": 32.95,
+      "index_date": "2025-04-25",
+      "index_close": 1456.430054,
+      "benchmark": 18.732322,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-05-25",
+      "monthly": 4.03,
+      "fund": 38.3,
+      "index_date": "2025-05-23",
+      "index_close": 1549.670044,
+      "benchmark": 26.333511,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-06-29",
+      "monthly": -0.39,
+      "fund": 37.77,
+      "index_date": "2025-06-27",
+      "index_close": 1607.72998,
+      "benchmark": 31.066722,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-07-27",
+      "monthly": 3.04,
+      "fund": 41.95,
+      "index_date": "2025-07-25",
+      "index_close": 1614.530029,
+      "benchmark": 31.621082,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-08-31",
+      "monthly": 3.33,
+      "fund": 46.67,
+      "index_date": "2025-08-29",
+      "index_close": 1646.469971,
+      "benchmark": 34.224916,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-09-28",
+      "monthly": 1.69,
+      "fund": 49.15,
+      "index_date": "2025-09-26",
+      "index_close": 1662.430054,
+      "benchmark": 35.526028,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-10-26",
+      "monthly": 0.16,
+      "fund": 49.39,
+      "index_date": "2025-10-24",
+      "index_close": 1642.829956,
+      "benchmark": 33.928172,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-11-30",
+      "monthly": -0.88,
+      "fund": 48.08,
+      "index_date": "2025-11-28",
+      "index_close": 1609.670044,
+      "benchmark": 31.224882,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2025-12-28",
+      "monthly": 1.51,
+      "fund": 50.31,
+      "index_date": "2025-12-23",
+      "index_close": 1666.51001,
+      "benchmark": 35.858637,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-01-25",
+      "monthly": 2.86,
+      "fund": 54.61,
+      "index_date": "2026-01-23",
+      "index_close": 1733.380005,
+      "benchmark": 41.31007,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-02-22",
+      "monthly": -0.95,
+      "fund": 53.14,
+      "index_date": "2026-02-20",
+      "index_close": 1884.150024,
+      "benchmark": 53.601271,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-03-29",
+      "monthly": -0.32,
+      "fund": 52.65,
+      "index_date": "2026-03-27",
+      "index_close": 1981.560059,
+      "benchmark": 61.542414,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-04-26",
+      "monthly": 3.16,
+      "fund": 57.47,
+      "index_date": "2026-04-24",
+      "index_close": 1994.27002,
+      "benchmark": 62.578566,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-05-31",
+      "monthly": -1.4,
+      "fund": 55.27,
+      "index_date": "2026-05-29",
+      "index_close": 2000.290039,
+      "benchmark": 63.069335,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-06-28",
+      "monthly": -1.76,
+      "fund": 52.54,
+      "index_date": "2026-06-26",
+      "index_close": 1900.569946,
+      "benchmark": 54.939869,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-07-26",
+      "monthly": 1.28,
+      "fund": 54.49,
+      "index_date": "2026-07-24",
+      "index_close": 2007.530029,
+      "benchmark": 63.65956,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-08-30",
+      "monthly": 4.18,
+      "fund": 60.94,
+      "index_date": "2026-08-28",
+      "index_close": 2099.850098,
+      "benchmark": 71.185754,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-09-27",
+      "monthly": -1.73,
+      "fund": 58.16,
+      "index_date": "2026-09-25",
+      "index_close": 2082.800049,
+      "benchmark": 69.795786,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-10-25",
+      "monthly": -0.46,
+      "fund": 57.43,
+      "index_date": "2026-10-23",
+      "index_close": 2101.120117,
+      "benchmark": 71.28929,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-11-29",
+      "monthly": -1.5,
+      "fund": 55.07,
+      "index_date": "2026-11-27",
+      "index_close": 2073.149902,
+      "benchmark": 69.009078,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    },
+    {
+      "date": "2026-12-24",
+      "monthly": 1.55,
+      "fund": 57.48,
+      "index_date": "2026-12-24",
+      "index_close": 2154.969971,
+      "benchmark": 75.679283,
+      "index_source": "Yahoo Finance · OSEBX.OL",
+      "updated_at": null
+    }
+  ],
+  "reports": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "slug": "halvarsrapport-2026",
+      "title": "Halvårsrapport 2026",
+      "kind": "Halvårsrapport",
+      "description": "Rapport fra første halvår 2026.",
+      "period_end": "2026-06-30",
+      "pdf_url": "/reports/halvarsrapport-2026.pdf",
+      "published": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "slug": "arsrapport-2025",
+      "title": "Årsrapport 2025",
+      "kind": "Årsrapport",
+      "description": "Fondets utvikling og arbeidet gjennom 2025.",
+      "period_end": "2025-12-31",
+      "pdf_url": "/reports/arsrapport-2025.pdf",
+      "published": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "slug": "halvarsrapport-2025",
+      "title": "Halvårsrapport 2025",
+      "kind": "Halvårsrapport",
+      "description": "En oppsummering av første halvår 2025.",
+      "period_end": "2025-06-30",
+      "pdf_url": "/reports/halvarsrapport-2025.pdf",
+      "published": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "slug": "arsrapport-2024",
+      "title": "Årsrapport 2024",
+      "kind": "Årsrapport",
+      "description": "Tilbakeblikk på fondet og arbeidet i 2024.",
+      "period_end": "2024-12-31",
+      "pdf_url": "/reports/arsrapport-2024.pdf",
+      "published": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "slug": "halvarsrapport-2024",
+      "title": "Halvårsrapport 2024",
+      "kind": "Halvårsrapport",
+      "description": "Rapport fra første halvår 2024.",
+      "period_end": "2024-06-30",
+      "pdf_url": "/reports/halvarsrapport-2024.pdf",
+      "published": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "slug": "arsrapport-2023",
+      "title": "Årsrapport 2023",
+      "kind": "Årsrapport",
+      "description": "Rapport fra fondets første år.",
+      "period_end": "2023-12-31",
+      "pdf_url": "/reports/arsrapport-2023.pdf",
+      "published": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "slug": "stresstest-2025",
+      "title": "Stresstest av porteføljen 2025",
+      "kind": "Analyse",
+      "description": "Stresstest av porteføljen for hele 2025.",
+      "period_end": "2025-12-31",
+      "pdf_url": "/reports/stresstest-2025.pdf",
+      "published": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "slug": "stresstest-h1-2025",
+      "title": "Stresstest av porteføljen H1 2025",
+      "kind": "Analyse",
+      "description": "Stresstest fra første halvår 2025.",
+      "period_end": "2025-06-30",
+      "pdf_url": "/reports/stresstest-h1-2025.pdf",
+      "published": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000009",
+      "slug": "risikoanalyse-mowi-2025",
+      "title": "Risikoanalyse av MOWI 2025",
+      "kind": "Analyse",
+      "description": "Risikoanalyse fra rapportarkivet, september 2025.",
+      "period_end": "2025-09-22",
+      "pdf_url": "/reports/risikoanalyse-mowi-2025.pdf",
+      "published": true,
+      "updated_at": null
+    }
+  ],
+  "members": [
+    {
+      "id": "00000000-0000-4000-8000-000000000100",
+      "name": "Nathaniel Stensen",
+      "role": "Leder",
+      "image_url": "/images/people-2025-26/portrait-02.jpeg",
+      "linkedin_url": "https://www.linkedin.com/in/nathaniel-stensen-5658aa257/",
+      "sort_order": 0,
+      "active": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000101",
+      "name": "Jens Karlsen",
+      "role": "Leder portefølje",
+      "image_url": "/images/people-2026-27/jens.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/jens-karlsen-6b63a3383/",
+      "sort_order": 1,
+      "active": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000102",
+      "name": "Trym Oscar Lillevik Bårdsen",
+      "role": "Leder analyse",
+      "image_url": "/images/people-2025-26/portrait-04.jpeg",
+      "linkedin_url": "https://www.linkedin.com/in/trym-bårdsen-365595294/",
+      "sort_order": 2,
+      "active": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000103",
+      "name": "Kristine Lunde",
+      "role": "Leder web",
+      "image_url": "/images/people-2026-27/kristine.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/kristine-lunde-3b2316386/",
+      "sort_order": 3,
+      "active": true,
+      "updated_at": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000104",
+      "name": "Iris Næss",
+      "role": "SoMe-ansvarlig",
+      "image_url": "/images/people-2026-27/iris.jpg",
+      "linkedin_url": "https://www.linkedin.com/in/iris-n%C3%A6ss-a05a98327/",
+      "sort_order": 4,
+      "active": true,
+      "updated_at": null
+    }
+  ],
+  "settings": {
+    "id": 1,
+    "board_period": "2026/2027",
+    "group_image": "/images/people-2026-27/alle.jpg",
+    "analysts_image": "/images/people-2026-27/analyse.jpg",
+    "managers_image": "/images/people-2026-27/forvalter.jpg",
+    "updated_at": null
+  }
+}

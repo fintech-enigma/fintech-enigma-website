@@ -1,0 +1,4 @@
+project_id = "fintech-enigma-web"
+
+[functions.osebx-quote]
+verify_jwt = true
