@@ -1,0 +1,408 @@
+[
+  {
+    "code": "A01",
+    "topic": "A",
+    "question": "Hva er Fintech Enigma, og hva er formålet?",
+    "answer": "Fintech Enigma er det langsiktige investeringsfondet til Linjeforeningen Enigma. Formålet er risikojustert avkastning på linjeforeningens sparepenger. Fondet er også en læringsarena for medlemmene.",
+    "chapter": "2.1"
+  },
+  {
+    "code": "A02",
+    "topic": "A",
+    "question": "Hvordan er Fintech Enigma organisert?",
+    "answer": "Vi har en leder, et styre og tre grupper: forvaltergruppen, analysegruppen og Web & SoMe. Hver gruppe har minst én leder, og kan ha en nestleder ved behov.",
+    "chapter": "2.3"
+  },
+  {
+    "code": "A03",
+    "topic": "A",
+    "question": "Hvem bestemmer hva?",
+    "answer": "Forvaltergruppen stemmer over investeringer. Styret i Fintech Enigma stemmer over styresaker, som styringsdokumenter, organisasjon og valg av ledere. Styret i Linjeforeningen Enigma fastsetter styringsparameteren i uttaksmodellen.",
+    "chapter": "2.2, 2.3 og 5.4"
+  },
+  {
+    "code": "A04",
+    "topic": "A",
+    "question": "Jeg er ny. Hvor begynner jeg?",
+    "answer": "Les kapittel 2–5 i kodeksen, se gjennom kursene i kunnskapsbasen, og si noe på det første møtet. Du trenger ikke kunne alt fra før.",
+    "chapter": "Om dokumentet, 5.1, 8.1, 10 og 12"
+  },
+  {
+    "code": "A05",
+    "topic": "A",
+    "question": "Hvordan forbereder jeg meg til et porteføljemøte?",
+    "answer": "Les casene som er lagt ut, gjør deg opp en mening, og skriv innspillene dine i meningsdokumentet før møtet.",
+    "chapter": "5.1, 5.3, 5.4 og 10"
+  },
+  {
+    "code": "A06",
+    "topic": "A",
+    "question": "Hvilke kurs og arrangementer har vi?",
+    "answer": "Vi holder egne kurs, henter inn eksterne foredragsholdere og arrangerer bedriftspresentasjoner. Kurs fra begge grupper er åpne for alle medlemmer.",
+    "chapter": "2.4 og 8.5"
+  },
+  {
+    "code": "A07",
+    "topic": "A",
+    "question": "Hvordan går penger inn og ut av fondet?",
+    "answer": "Det følger uttaksmodellen. Hvert år gjøres én kapitaljustering, per 31. august: Enten tar linjeforeningen ut avkastning, eller så skyter den inn ny kapital.",
+    "chapter": "2.2 og vedlegg A"
+  },
+  {
+    "code": "A08",
+    "topic": "A",
+    "question": "Hvilke holdninger jobber vi etter?",
+    "answer": "Vi lærer av feil, lar alle stemmer telle, kommer forberedt, tåler uenighet og deler kunnskap. Og vi husker at vi forvalter andres penger.",
+    "chapter": "10"
+  },
+  {
+    "code": "A09",
+    "topic": "A",
+    "question": "Jeg er blitt leder. Hva er ansvaret mitt?",
+    "answer": "Som gruppeleder sitter du i styret, holder gruppen i gang og samordner med de andre gruppene. Lederen for Fintech Enigma har i tillegg det overordnede ansvaret. Handler gjennomføres av lederen for Fintech Enigma eller lederen for forvaltergruppen.",
+    "chapter": "2.3, 5.5, 8.5 og 9"
+  },
+  {
+    "code": "A10",
+    "topic": "A",
+    "question": "Hva gjør vi når vi er uenige?",
+    "answer": "Vi diskuterer caset, ikke personen, og så stemmer forvaltergruppen. Er beslutningen stor eller omstridt, venter vi til neste møte.",
+    "chapter": "5.4 og 10"
+  },
+  {
+    "code": "B01",
+    "topic": "B",
+    "question": "Hva er investeringsfilosofien vår?",
+    "answer": "Vi kjøper kvalitetsselskaper til en fornuftig pris, valgt ut fra selskapsanalyse og ikke makrotiming. Vi vurderer risikoen først, sprer den bevisst og holder defensive aktiva som en fast del av porteføljen.",
+    "chapter": "3"
+  },
+  {
+    "code": "B02",
+    "topic": "B",
+    "question": "Når bør vi gå mot strømmen?",
+    "answer": "Når analysen støtter det og prisingen gir et godt utgangspunkt. Uten en edge, altså et analytisk fortrinn, antar vi at markedet har rett.",
+    "chapter": "3 (P5)"
+  },
+  {
+    "code": "B03",
+    "topic": "B",
+    "question": "Hvordan bruker vi makro når vi investerer?",
+    "answer": "Vi bruker makro til å forstå risiko og tenke i scenarioer, ikke til å spå renter, valuta eller konjunkturer. Selve beslutningen forankres i selskapsanalysen.",
+    "chapter": "3 (P3) og 8.5"
+  },
+  {
+    "code": "B04",
+    "topic": "B",
+    "question": "Hvorfor har vi renter, kontanter og gull?",
+    "answer": "De er en bevisst sikring, ikke en rest. Defensive aktiva demper fall og gir oss penger til å kjøpe når prisene kommer ned.",
+    "chapter": "3 (P1)"
+  },
+  {
+    "code": "B05",
+    "topic": "B",
+    "question": "Hvorfor ligger vi noen ganger bak Oslo Børs?",
+    "answer": "Porteføljen er ikke laget for å ligne indeksen. Når vi avviker fra sektorvektene, vil det i perioder slå negativt ut. Vi forklarer hvorfor i rapportene.",
+    "chapter": "3 (P2) og 9.4"
+  },
+  {
+    "code": "B06",
+    "topic": "B",
+    "question": "Hvor stor bør en posisjon være?",
+    "answer": "Jo mer usikkert caset er, desto mindre posisjon. De fleste aksjeposisjonene våre har ligget mellom omtrent 3 og 10 % av porteføljen.",
+    "chapter": "4.2 og 8.5"
+  },
+  {
+    "code": "B07",
+    "topic": "B",
+    "question": "Hvor stor sikkerhetsmargin trenger vi?",
+    "answer": "Minst 10 % mellom estimert fair value og pris for stabile selskaper, helst 15 % eller mer. Marginen øker med risikoen i selskapet.",
+    "chapter": "4.3"
+  },
+  {
+    "code": "B08",
+    "topic": "B",
+    "question": "Hvordan lager jeg bear-, base- og bull-scenario?",
+    "answer": "Alle tre skal være realistiske. Base er konservativ, bull betyr at risikoene løser seg noenlunde smertefritt, og bear er det samme på motsatt side.",
+    "chapter": "4.4"
+  },
+  {
+    "code": "B09",
+    "topic": "B",
+    "question": "Hvordan vurderer jeg gjeld, kontantstrøm og utvanning?",
+    "answer": "Sjekk om selskapet trenger ny kapital før det kan levere på caset, og følg kontantstrømmen helt ned etter renter, skatt og reinvesteringer.",
+    "chapter": "4.6, 4.7 og 11"
+  },
+  {
+    "code": "B10",
+    "topic": "B",
+    "question": "Hva gjør jeg med usikre oppsider i et case?",
+    "answer": "Sett dem til null. Verdier som avhenger av usikre eller binære utfall, tas ikke med i verdsettelsen. Caset skal stå på egne ben uten dem.",
+    "chapter": "4.5 og 11"
+  },
+  {
+    "code": "B11",
+    "topic": "B",
+    "question": "Hvordan vurderer jeg om en kilde er til å stole på?",
+    "answer": "Spør hvem som skriver, og hvorfor. Er forfatteren selv posisjonert i aksjen, tar vi tallene med en klype salt og regner selv der vi kan.",
+    "chapter": "4.10 og 9.4"
+  },
+  {
+    "code": "B12",
+    "topic": "B",
+    "question": "Hvordan sprer vi risikoen i porteføljen?",
+    "answer": "Vi sprer på selskaper, sektorer, land og aktivaklasser, og vurderer hva en ny posisjon gjør med porteføljen som helhet.",
+    "chapter": "3 (P6), 4.9 og 8.5"
+  },
+  {
+    "code": "B13",
+    "topic": "B",
+    "question": "Hva kan gå galt selv i et godt selskap?",
+    "answer": "Driften kan stoppe. Også selskaper med sterk historikk kan miste inntektene i måneder. Kontrakter og forsikring reduserer risikoen, men fjerner den ikke.",
+    "chapter": "4.1, 4.8 og 11"
+  },
+  {
+    "code": "C01",
+    "topic": "C",
+    "question": "Hvordan foreslår jeg en aksje?",
+    "answer": "Analyser og verdsett selskapet først, lag et kort case før møtet, og presenter det på porteføljemøtet. Så diskuterer og stemmer forvaltergruppen. Alle medlemmer kan foreslå.",
+    "chapter": "5.1–5.4"
+  },
+  {
+    "code": "C02",
+    "topic": "C",
+    "question": "Hvordan skriver jeg en selskapsanalyse?",
+    "answer": "Bruk analysemalen i kunnskapsbasen. Det viktigste er caset: hvorfor markedet tar feil, og hva som får aksjen til å bli priset om.",
+    "chapter": "5.2"
+  },
+  {
+    "code": "C03",
+    "topic": "C",
+    "question": "Hvordan lager jeg et kort case?",
+    "answer": "Fire deler: hva selskapet gjør, caset, hovedrisikoene og verdsettingen. Del det før møtet, slik at alle får tenkt seg om.",
+    "chapter": "5.3"
+  },
+  {
+    "code": "C04",
+    "topic": "C",
+    "question": "Hvordan vet jeg om vi bør kjøpe en aksje?",
+    "answer": "Når verdien er klart høyere enn prisen, nedsiden er forstått, og posisjonen gjør porteføljen bedre. Du bør kunne oppsummere caset i tre setninger og vite hva som må skje for at vi selger. Gå gjennom sjekklisten i oppslaget før du foreslår aksjen.",
+    "chapter": "3 (P4), 4 og 5.7"
+  },
+  {
+    "code": "C05",
+    "topic": "C",
+    "question": "Hva skjer etter at vi har stemt?",
+    "answer": "Handelen gjennomføres etter vedtaket, av lederen for Fintech Enigma eller lederen for forvaltergruppen. Deretter følges posisjonen opp og omtales i neste rapport.",
+    "chapter": "5.4–5.6"
+  },
+  {
+    "code": "C06",
+    "topic": "C",
+    "question": "Hvordan følger vi opp en posisjon?",
+    "answer": "Etter hver kvartalsrapport spør vi om caset fortsatt er intakt. Svaret oppdateres i meningsdokumentet og i rapportene.",
+    "chapter": "5.6"
+  },
+  {
+    "code": "C07",
+    "topic": "C",
+    "question": "Hvordan vet jeg om vi bør selge en aksje?",
+    "answer": "Når caset er spilt ut eller svekket, ledelsen mister troverdighet, eller vi finner noe bedre. Kjøpskursen er irrelevant. Spør heller: Ville vi kjøpt aksjen i dag?",
+    "chapter": "6"
+  },
+  {
+    "code": "C08",
+    "topic": "C",
+    "question": "Kan vi kjøpe tilbake en aksje vi har solgt?",
+    "answer": "Ja, men bare hvis grunnene til at vi solgte, er borte, eller vi har en ny tese.",
+    "chapter": "11"
+  },
+  {
+    "code": "C09",
+    "topic": "C",
+    "question": "Hva har vi lært av tidligere investeringer?",
+    "answer": "At kontantstrøm ikke er det samme som fri kontantstrøm, at en billig aksje ikke er en trygg aksje, og at vi selger når ledelsen mister troverdighet eller for mye er ukjent.",
+    "chapter": "11"
+  },
+  {
+    "code": "D01",
+    "topic": "D",
+    "question": "Hvordan verdsetter jeg et selskap med DCF?",
+    "answer": "Anslå den frie kontantstrømmen, diskonter den med WACC, legg til terminalverdien og trekk fra netto gjeld. Del på antall aksjer, og sammenlign med kursen.",
+    "chapter": "7.1"
+  },
+  {
+    "code": "D02",
+    "topic": "D",
+    "question": "Hvordan vet jeg om DCF-modellen min er god?",
+    "answer": "Når alle antakelser er begrunnet, terminalverdien ikke er mer enn 75 % av EV, og verdien tåler at du endrer på forutsetningene.",
+    "chapter": "7.2"
+  },
+  {
+    "code": "D03",
+    "topic": "D",
+    "question": "Hvilket avkastningskrav skal jeg bruke?",
+    "answer": "Bruk WACC, med risikopremie og sektor-WACC fra for eksempel Damodaran som utgangspunkt. Mer konservative krav oppmuntres, men begrunn dem.",
+    "chapter": "4.3, 7.1, 7.2 og 8.4"
+  },
+  {
+    "code": "D04",
+    "topic": "D",
+    "question": "Når bør jeg ikke bruke DCF?",
+    "answer": "Når kontantstrømmen eller avkastningskravet ikke lar seg anslå på en fornuftig måte, for eksempel i banker, sykliske selskaper og selskaper som ikke tjener penger ennå.",
+    "chapter": "7.3"
+  },
+  {
+    "code": "D05",
+    "topic": "D",
+    "question": "Hvilke nøkkeltall bør jeg se på i ulike sektorer?",
+    "answer": "Det avhenger av hva som driver verdien. For bank er det ROE og P/B, for shipping P/NAV, og for rigg ordrereserve og dagrater.",
+    "chapter": "7.4"
+  },
+  {
+    "code": "E01",
+    "topic": "E",
+    "question": "Hva gjør analysegruppen?",
+    "answer": "Analysegruppen lager analyser som er beslutningsstøtte for forvaltergruppen, som stresstester og risikoanalyser. Den driver også egne prosjekter i kvantitativ finans.",
+    "chapter": "8"
+  },
+  {
+    "code": "E02",
+    "topic": "E",
+    "question": "Hvordan gjennomfører jeg et prosjekt i analysegruppen?",
+    "answer": "Meld deg på et prosjekt i semesterets prosjektkatalog. Dere er omtrent 2–6 personer og bruker 6–10 uker. Bestem problemstillingen og referansen før dere ser resultatene.",
+    "chapter": "8.1 og 8.2"
+  },
+  {
+    "code": "E03",
+    "topic": "E",
+    "question": "Hva leverer jeg når prosjektet er ferdig?",
+    "answer": "Dokumentert kode på GitHub, en analyserapport eller kort research note, en kort presentasjon og en refleksjon over hva analysen kan og ikke kan si. Dashboard er valgfritt.",
+    "chapter": "8.1 og 8.7"
+  },
+  {
+    "code": "E04",
+    "topic": "E",
+    "question": "Hvordan vet jeg om strategien min fungerer?",
+    "answer": "Den må slå en enkel referanse, etter kostnader, på data den ikke ble utviklet på. Før det har den ikke vist noe.",
+    "chapter": "8.3"
+  },
+  {
+    "code": "E05",
+    "topic": "E",
+    "question": "Hvordan bruker jeg maskinlæring uten å lure meg selv?",
+    "answer": "Pass på at modellen aldri får informasjon fra fremtiden. Prediker avkastning, ikke pris, og bruk kryssvalidering laget for tidsserier.",
+    "chapter": "8.3"
+  },
+  {
+    "code": "E06",
+    "topic": "E",
+    "question": "Hvordan vet jeg om jeg lager en god stresstest?",
+    "answer": "En god stresstest bygger på forvaltergruppens forventninger, bruker en modell som passer hver aksje, og viser både et normalt og et stresset marked. Antakelsene er skrevet ned.",
+    "chapter": "4.9, 8.4 og 8.5"
+  },
+  {
+    "code": "E07",
+    "topic": "E",
+    "question": "Hvilken simuleringsmodell skal jeg bruke?",
+    "answer": "Start med geometrisk Brownsk bevegelse. Bruk mean-reversion eller hopp når prisen faktisk oppfører seg slik, for eksempel for råvarekorrelerte aksjer.",
+    "chapter": "4.9 og 8.4"
+  },
+  {
+    "code": "E08",
+    "topic": "E",
+    "question": "Hvordan bestiller forvaltergruppen en analyse?",
+    "answer": "Formuler spørsmålet, gi forventningene deres og si når dere trenger svaret. Lederen for analysegruppen fordeler oppgaven, og resultatet presenteres på porteføljemøtet.",
+    "chapter": "8.5"
+  },
+  {
+    "code": "E09",
+    "topic": "E",
+    "question": "Hvordan lager jeg en stop-loss-analyse?",
+    "answer": "Simuler kursen, se på fordelingen av utfall, og foreslå et nivå vi selger på, fast eller glidende. Den brukes når caset er svekket, men trenden fortsatt er god.",
+    "chapter": "6, 8.4, 8.5 og 11"
+  },
+  {
+    "code": "E10",
+    "topic": "E",
+    "question": "Hvordan skriver jeg en «Hva betyr X for porteføljen vår?»-rapport?",
+    "answer": "Velg en aktuell hendelse, finn posisjonene som berøres, og vis effekten i én hovedfigur. Bruk malen i kunnskapsbasen.",
+    "chapter": "8.3 og 8.6"
+  },
+  {
+    "code": "F01",
+    "topic": "F",
+    "question": "Hvordan skriver jeg en månedsrapport?",
+    "answer": "Bruk månedsrapportmalen i Overleaf. Rapporten har fire deler: sammendrag, markedet og porteføljen, utvikling, og vekting og avkastning per posisjon.",
+    "chapter": "9.2–9.4"
+  },
+  {
+    "code": "F02",
+    "topic": "F",
+    "question": "Hvordan skriver jeg halvårs- og årsrapporten?",
+    "answer": "Bruk den generelle rapportmalen. Rapporten går gjennom fondet posisjon for posisjon og forklarer alle salg. Årsrapporten dekker hele året og har alltid et makrokapittel.",
+    "chapter": "9.2"
+  },
+  {
+    "code": "F03",
+    "topic": "F",
+    "question": "Hvilke rapporter lager vi, og når?",
+    "answer": "Månedsrapport og analyserapport hver måned, halvårsrapport og stresstest hvert halvår, årsrapport hvert år og en spalte i studentavisen hvert semester.",
+    "chapter": "9.1"
+  },
+  {
+    "code": "F04",
+    "topic": "F",
+    "question": "Hvordan skriver vi om dårlige resultater?",
+    "answer": "Like åpent som om de gode. Vi forklarer årsaken, kaller feil det de er, og begrunner salg som ga tap.",
+    "chapter": "9.4 og 10"
+  },
+  {
+    "code": "F05",
+    "topic": "F",
+    "question": "Hva kan vi skrive offentlig om fondet?",
+    "answer": "Skriv saklig og profesjonelt, og hold deg til det som allerede er publisert i rapportene.",
+    "chapter": "8.6, 9.1 og 9.4"
+  },
+  {
+    "code": "F06",
+    "topic": "F",
+    "question": "Hvilke nøkkeltall viser vi alltid?",
+    "answer": "Avkastning hittil i år og siden oppstart, alltid mot OSEBX, i tillegg til 1-års standardavvik og Sharpe-ratio. Halvårs- og årsrapporten viser også beta.",
+    "chapter": "9.3"
+  },
+  {
+    "code": "G01",
+    "topic": "G",
+    "question": "Hvor finner jeg maler, kurs og rapporter?",
+    "answer": "I kunnskapsbasen. Maler, kurs, analyser og rapporter har hver sin mappe, og filoversikten øverst viser hva som ligger hvor. Spør din nærmeste leder om tilgang.",
+    "chapter": "12.1"
+  },
+  {
+    "code": "G02",
+    "topic": "G",
+    "question": "Hvordan legger jeg inn en fil i kunnskapsbasen?",
+    "answer": "Gi filen riktig navn, og send den til lederen for Fintech Enigma. Alle oppdateringer av kunnskapsbasen går via lederen. Send bare det andre kan ta i bruk raskt.",
+    "chapter": "12.2 og 12.3"
+  },
+  {
+    "code": "G03",
+    "topic": "G",
+    "question": "Hvordan foreslår jeg en endring i kodeksen?",
+    "answer": "Ta forslaget til lederen for gruppen din, som tar det opp i styret. Vedtatte endringer legges inn via lederen for Fintech Enigma. Endringer bygger på etablert praksis eller et styrevedtak, ikke på personlige meninger.",
+    "chapter": "Om dokumentet"
+  },
+  {
+    "code": "G04",
+    "topic": "G",
+    "question": "Kan jeg bruke AI til å oppdatere kunnskapsbasen?",
+    "answer": "Ja, men endringene går via lederen for Fintech Enigma. La AI-agenten lese mappen med AI-instrukser først. Der står stilen, versjoneringen og regelen mot personlige meninger.",
+    "chapter": "Om dokumentet og 12.3"
+  },
+  {
+    "code": "G05",
+    "topic": "G",
+    "question": "Hva betyr ordene vi bruker?",
+    "answer": "Ordlisten forklarer forkortelser og fagord fra AISC til WACC. Hele listen står i kodeksen og i oppslaget.",
+    "chapter": "Vedlegg B"
+  }
+]

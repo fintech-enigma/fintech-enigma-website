@@ -165,14 +165,12 @@ h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:500;letter-spacing:-.045em}
 
 .footer-partner img{width:170px;height:auto;max-width:100%;margin-top:4px}
 
-@media(max-width:1000px){.footer-grid{gap:28px;grid-template-columns:1.2fr 1fr 1fr}
-.footer-contact{grid-column:2/4}
+@media(max-width:1000px){.footer-grid{gap:20px;grid-template-columns:1.2fr 1fr 1fr 1fr}
 .footer-partner img{width:155px}
 }
 
 @media(max-width:760px){.footer-grid{grid-template-columns:1fr 1fr;gap:32px}
-.footer-enigma{grid-column:1/-1}
-.footer-contact{grid-column:auto}
+.footer-grid>div{min-width:0;overflow-wrap:anywhere}
 .footer-column h2{margin-bottom:15px}
 .footer-enigma img{width:130px}
 }
@@ -275,3 +273,28 @@ h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:500;letter-spacing:-.045em}
 
 .returns-heading .returns-start{margin:0;text-align:right}
 @media(max-width:760px){.returns-heading .returns-start{text-align:left}}
+
+.footer-bottom{gap:12px 28px;flex-wrap:wrap}
+.questions{max-width:880px;overflow-wrap:anywhere}
+.questions label,.questions summary{font-weight:600;font-size:1.1rem}
+.questions input{display:block;width:100%;margin:10px 0 6px;border:1px solid #94bdcf;background:white;font:inherit;padding:14px;border-radius:6px}
+.questions input:focus-visible,.questions summary:focus-visible{outline:3px solid #0879ad;outline-offset:3px}
+.questions [role=status],.questions .question-ref{font-size:.94rem;color:var(--muted)}
+.questions nav{margin-top:24px}
+.questions section{margin-top:52px}
+.questions h2{margin-bottom:20px;font-size:clamp(1.45rem,3vw,2rem)}
+.questions details{border-top:1px solid var(--line)}
+.questions summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;cursor:pointer;list-style:none}
+.questions summary::-webkit-details-marker{display:none}
+.questions summary:after{content:'+';color:#0879ad;font-size:1.5rem;font-weight:400}
+.questions details[open] summary:after{content:'−'}
+.questions details[open] summary,.questions summary:hover{color:#0879ad}
+.questions details p{max-width:75ch;margin-bottom:16px}
+.questions .question-ref{padding:14px 18px;background:#f2f9fc;border-radius:6px;margin-bottom:24px}
+.questions .text-link{font-size:.93rem;margin-top:16px}
+.actions .button,.report-cover>div,.content-card h2{overflow-wrap:anywhere}
+@media(min-width:761px) and (max-width:960px){
+  .header-inner{flex-wrap:wrap;padding-block:12px}
+  .navigation{flex-wrap:wrap;gap:10px 14px}
+  .navigation>a:not(.button){font-size:.87rem}
+}

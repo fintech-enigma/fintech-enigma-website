@@ -26,7 +26,7 @@ test('Safe links and slugs',()=>{
 })
 test('Initial data contains the existing reports, members and 47 returns',()=>{
  assert.equal(initial.returns.length,47);assert.equal(initial.members.length,5)
- assert.equal(latestReport(initial.reports).slug,'halvarsrapport-2026')
+ assert.equal(latestReport(initial.reports).slug,'manedsrapport-november-2026')
  assert.equal(initial.returns.at(-1).fund,57.48)
  for(const r of initial.returns){assert.doesNotThrow(()=>returnPayload(r));assert.ok(Math.abs(r.benchmark-(r.index_close/BASE_CLOSE-1)*100)<0.00001)}
  for(const r of initial.reports)assert.ok(fs.existsSync(new URL(`../public${r.pdf_url}`,import.meta.url)))
@@ -39,4 +39,21 @@ test('Chart axis remains bounded for zero, negative and large returns',()=>{
   assert.ok(axis.ticks.length<=8)
   for(const value of values) assert.ok(value>=axis.min && value<=axis.max)
  }
+})
+
+import { findQuestions, topics } from '../src/lib/questions.js'
+
+test('Member lookup includes all seven themes, references and answer text',()=>{
+  const rows = findQuestions(null)
+  assert.equal(new Set(rows.map(r=>r.code)).size,58)
+  assert.deepEqual([...new Set(rows.map(r=>r.topic))], Object.keys(topics))
+  assert.ok(rows.every(r=>r.chapter && r.question.endsWith('?') && r.answer))
+  assert.equal(findQuestions(null,' AISC ')[0].code,'G05')
+  assert.equal(findQuestions(null,'stop-loss')[0].code,'E09')
+  assert.deepEqual(findQuestions([]),[])
+})
+test('Published monthly reports supersede older reports, drafts stay hidden',()=>{
+  const monthly=initial.reports.find(r=>r.slug==='manedsrapport-november-2026')
+ assert.deepEqual(initial.reports.filter(r=>r.kind==='Månedsrapport').map(r=>r.period_end),['2026-11-30','2026-10-31','2026-09-30'])
+  assert.equal(latestReport([...initial.reports,{...monthly,period_end:'2026-12-31',published:false}]),monthly)
 })
